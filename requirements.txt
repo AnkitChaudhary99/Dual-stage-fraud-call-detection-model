@@ -1,0 +1,12 @@
+torch
+torchaudio
+torchvision
+transformers
+openai-whisper
+librosa
+numpy
+soundfile
+
+fastapi
+uvicorn
+python-multipart
